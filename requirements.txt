@@ -1,0 +1,1 @@
+create a c++ desktop application to run on mac that will display the basic 3D objects. The basic 3D objects should be created and preloaded.
